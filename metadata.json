@@ -1,0 +1,6 @@
+{
+  "name": "Learn and Practice Easily",
+  "description": "AI-powered academic learning platform for B.Tech and university students with structured syllabi, theory notes, smart quizzes, interactive mind maps, study groups, and verified subscriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
